@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>9. Cổng học viên — Hướng dẫn TTHTCĐ</title>
+  <link rel="stylesheet" href="css/guide.css">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="hoc-vien" class="role-student">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="content">
+    <p><span class="badge badge--student">Học viên</span></p>
+    <h1>9. Cổng học viên — học bài ở đâu?</h1>
+
+    <h2>Có 3 cách bắt đầu học</h2>
+    <table>
+      <thead><tr><th>Tình huống</th><th>Làm gì</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Chưa có tài khoản</td>
+          <td><a href="01-dang-nhap.html">Đăng ký tài khoản</a> tại tab Đăng Ký trên /dang-nhap</td>
+        </tr>
+        <tr>
+          <td>Khóa “Học ngay” (tự học)</td>
+          <td>Vào /khoa-hoc → mở khóa → bấm <strong>Học ngay</strong></td>
+        </tr>
+        <tr>
+          <td>Khóa phải xếp lớp</td>
+          <td>Bấm <strong>Đăng ký khóa này</strong> → chờ trung tâm xếp → vào cổng học viên</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Vào cổng học viên</h2>
+    <ol class="steps">
+      <li>Đăng nhập tài khoản học viên</li>
+      <li>Mở <span class="path">/hoc-vien</span> (Tổng quan)</li>
+      <li>Menu: <strong>Khóa học của tôi</strong> (<span class="path">/hoc-vien/hoc-tap</span>), <strong>Lịch học</strong> (<span class="path">/hoc-vien/lich-hoc</span>)</li>
+    </ol>
+
+    <figure class="shot">
+      <img src="images/40-hv-dashboard.png" alt="Tổng quan học viên">
+      <figcaption><strong>Ảnh.</strong> Tổng quan học viên — thường có nút <em>Học tiếp</em> nếu đang học dở.</figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="images/41-hv-khoa-cua-toi.png" alt="Khóa học của tôi">
+      <figcaption><strong>Ảnh.</strong> <em>Khóa học của tôi</em> — danh sách khóa đã mở / đang học.</figcaption>
+    </figure>
+
+    <h2>Cách học một bài</h2>
+    <ol class="steps">
+      <li>Từ <strong>Khóa học của tôi</strong> hoặc nút <strong>Học ngay</strong> trên trang khóa</li>
+      <li>Mở trình học <span class="path">/hoc/…</span></li>
+      <li>Chọn bài ở mục lục bên trái</li>
+      <li>Xem video / đọc tài liệu → bấm <strong>Tôi đã xem xong</strong> / <strong>Tôi đã đọc xong</strong> để ghi tiến độ</li>
+      <li>Bài kiểm tra: trả lời hết → Nộp bài</li>
+    </ol>
+
+    <figure class="shot">
+      <img src="images/43-hv-hoc-bai.png" alt="Trình học bài">
+      <figcaption><strong>Ảnh.</strong> Màn hình học bài. Thanh % phía trên = tiến độ. Nút <em>Thoát</em> quay lại danh sách / trang khóa.</figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="images/43b-hv-hoc-bai-da-dang-nhap.png" alt="Học khi đã đăng nhập">
+      <figcaption><strong>Ảnh.</strong> Khi đã đăng nhập học viên, tiến độ được lưu vào tài khoản.</figcaption>
+    </figure>
+
+    <div class="card card--warn">
+      Nếu bấm Học ngay mà báo không có quyền: khóa đang để chế độ <em>Theo lớp</em> — cần đăng ký xếp lớp trước, hoặc nhờ admin đổi chế độ truy cập.
+    </div>
+
+    <h2>Xem lịch</h2>
+    <ul>
+      <li>Trong cổng: <strong>Lịch học</strong> — lịch lớp mình được xếp</li>
+      <li>Công khai: <span class="path">/lich</span> — lịch trung tâm (không cần đăng nhập)</li>
+    </ul>
+    <figure class="shot">
+      <img src="images/42-hv-lich.png" alt="Lịch học viên">
+      <figcaption><strong>Ảnh.</strong> Lịch trên cổng học viên.</figcaption>
+    </figure>
+
+    <div class="pager">
+      <a href="08-giao-vien.html">← Giáo viên</a>
+      <a class="primary" href="10-faq.html">Tiếp: FAQ →</a>
+    </div>
+  </main>
+</div>
+<script src="_nav.js"></script>
+</body>
+</html>

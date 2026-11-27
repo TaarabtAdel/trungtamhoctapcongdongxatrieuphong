@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5. Khóa học LMS — Hướng dẫn TTHTCĐ</title>
+  <link rel="stylesheet" href="css/guide.css">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="admin-khoa">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="content">
+    <p><span class="badge badge--admin">Quản trị</span></p>
+    <h1>5. Quản lý khóa học (LMS)</h1>
+
+    <h2>Vào đâu?</h2>
+    <ol class="steps">
+      <li><span class="path">/quan-tri</span> → menu <strong>LMS → Khóa học</strong></li>
+      <li>URL: <span class="path">/quan-tri/courses</span></li>
+      <li>Thêm mới: <span class="path">/quan-tri/courses/create</span></li>
+    </ol>
+
+    <figure class="shot">
+      <img src="images/11-admin-courses.png" alt="Danh sách khóa học admin">
+      <figcaption><strong>Ảnh.</strong> Danh sách khóa. Bấm <em>Thêm</em> hoặc biểu tượng sửa trên từng dòng.</figcaption>
+    </figure>
+
+    <h2>Thêm khóa học mới</h2>
+    <ol class="steps">
+      <li>Bấm thêm khóa → nhập <strong>Tên khóa học *</strong> (ô lớn phía trên).</li>
+      <li>Ở cột phải, chọn bắt buộc:
+        <ul>
+          <li><strong>Hình thức *</strong> — Trực tuyến / Trực tiếp / Kết hợp</li>
+          <li><strong>Cách vận hành *</strong> — Tự học online <em>hoặc</em> Đăng ký rồi xếp lớp</li>
+          <li><strong>Chế độ truy cập *</strong> — Không cần đăng nhập / Cần đăng nhập / Theo lớp</li>
+          <li><strong>Nguồn *</strong> — Nội bộ hoặc Nguồn ngoài (+ URL nếu ngoài)</li>
+        </ul>
+      </li>
+      <li>Viết mô tả, mục tiêu; thêm bài học (Video / Tài liệu / Bài đọc / Kiểm tra).</li>
+      <li>Bật <strong>Công khai trên website</strong> khi sẵn sàng → <strong>Lưu khóa học</strong>.</li>
+    </ol>
+
+    <figure class="shot">
+      <img src="images/12-admin-course-create.png" alt="Form thêm khóa học">
+      <figcaption><strong>Ảnh.</strong> Form thêm khóa. Các trường có dấu <span style="color:#c0392b">*</span> là bắt buộc — thiếu sẽ không lưu được.</figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="images/13-admin-course-edit.png" alt="Sửa khóa và bài học">
+      <figcaption><strong>Ảnh.</strong> Màn sửa khóa: mô tả + chương trình bài học bên trái; phân loại / vận hành / truy cập bên phải.</figcaption>
+    </figure>
+
+    <h2>Chọn vận hành + truy cập thế nào?</h2>
+    <table>
+      <thead><tr><th>Mục tiêu</th><th>Cách vận hành</th><th>Truy cập</th><th>Nút trên web</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Video xem tự do</td>
+          <td>Tự học online</td>
+          <td>Không cần đăng nhập</td>
+          <td><strong>Học ngay</strong></td>
+        </tr>
+        <tr>
+          <td>Cần tài khoản, không cần lớp</td>
+          <td>Tự học online</td>
+          <td>Cần đăng nhập</td>
+          <td><strong>Học ngay</strong> → bắt đăng nhập</td>
+        </tr>
+        <tr>
+          <td>Tập huấn có lớp, điểm danh</td>
+          <td>Đăng ký rồi xếp lớp</td>
+          <td>Theo lớp</td>
+          <td><strong>Đăng ký khóa này</strong></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="card card--tip">
+      Sau khi lưu &amp; bật công khai, kiểm tra ngoài web tại <span class="path">/khoa-hoc</span> → mở khóa → thử nút CTA.
+    </div>
+
+    <div class="pager">
+      <a href="04-admin-tin-tuc.html">← Đăng tin</a>
+      <a class="primary" href="06-admin-lop-dang-ky.html">Tiếp: Đăng ký · Lớp →</a>
+    </div>
+  </main>
+</div>
+<script src="_nav.js"></script>
+</body>
+</html>

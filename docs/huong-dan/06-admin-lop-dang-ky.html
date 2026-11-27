@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>6. Đăng ký · Lớp · Điểm danh — Hướng dẫn TTHTCĐ</title>
+  <link rel="stylesheet" href="css/guide.css">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="admin-lop">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="content">
+    <p><span class="badge badge--admin">Quản trị</span></p>
+    <h1>6. Đăng ký học · Lớp · Điểm danh</h1>
+    <p>Dành cho khóa <em>Đăng ký rồi xếp lớp</em>. Người dân gửi form → cán bộ xếp vào lớp → điểm danh theo buổi.</p>
+
+    <h2>A. Xem đăng ký từ dân</h2>
+    <ol class="steps">
+      <li>Menu <strong>LMS → Đăng ký học</strong></li>
+      <li>URL: <span class="path">/quan-tri/registrations</span></li>
+      <li>Mở từng hồ sơ → cập nhật trạng thái / ghi chú</li>
+      <li>Khi đủ điều kiện: dùng chức năng <strong>xếp vào lớp</strong> (nút enroll trên form chi tiết, nếu có) hoặc thêm HV vào lớp thủ công</li>
+    </ol>
+    <figure class="shot">
+      <img src="images/15-admin-dang-ky.png" alt="Hộp thư đăng ký học">
+      <figcaption><strong>Ảnh.</strong> Danh sách đăng ký học. Đây là “hộp thư” nhận từ trang <span class="path">/dang-ky</span>.</figcaption>
+    </figure>
+
+    <h2>B. Tạo / quản lý lớp</h2>
+    <ol class="steps">
+      <li>Menu <strong>LMS → Lớp học</strong> → <span class="path">/quan-tri/classes</span></li>
+      <li>Thêm lớp: chọn khóa học, giáo viên, thời gian, địa điểm…</li>
+      <li>Thêm học viên vào lớp (từ danh sách HV hoặc từ đăng ký đã duyệt)</li>
+    </ol>
+    <figure class="shot">
+      <img src="images/16-admin-lop.png" alt="Danh sách lớp học">
+      <figcaption><strong>Ảnh.</strong> Danh sách lớp. Giáo viên chỉ thấy lớp được phân công trên cổng /giao-vien.</figcaption>
+    </figure>
+
+    <h2>C. Điểm danh</h2>
+    <ol class="steps">
+      <li>Menu <strong>LMS → Điểm danh</strong> → <span class="path">/quan-tri/sessions</span></li>
+      <li>Tạo buổi học gắn với lớp → mở buổi → đánh dấu có mặt / vắng → Lưu</li>
+      <li>Giáo viên cũng điểm danh được tại cổng giáo viên (cùng dữ liệu)</li>
+    </ol>
+    <figure class="shot">
+      <img src="images/17-admin-diem-danh.png" alt="Điểm danh admin">
+      <figcaption><strong>Ảnh.</strong> Module điểm danh trong quản trị.</figcaption>
+    </figure>
+
+    <h2>D. Giáo viên &amp; học viên (hồ sơ)</h2>
+    <ul>
+      <li><strong>LMS → Học viên</strong> — <span class="path">/quan-tri/students</span> — tạo hồ sơ, có thể tạo kèm tài khoản đăng nhập</li>
+      <li><strong>LMS → Giáo viên</strong> — <span class="path">/quan-tri/teachers</span></li>
+    </ul>
+    <figure class="shot">
+      <img src="images/20-admin-hoc-vien.png" alt="Danh sách học viên">
+      <figcaption><strong>Ảnh.</strong> Quản lý học viên.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="images/21-admin-giao-vien.png" alt="Danh sách giáo viên">
+      <figcaption><strong>Ảnh.</strong> Quản lý giáo viên.</figcaption>
+    </figure>
+
+    <div class="pager">
+      <a href="05-admin-khoa-hoc.html">← Khóa học</a>
+      <a class="primary" href="07-admin-noi-dung-khac.html">Tiếp: Lịch &amp; cấu hình →</a>
+    </div>
+  </main>
+</div>
+<script src="_nav.js"></script>
+</body>
+</html>

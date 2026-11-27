@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>4. Đăng tin / thông báo — Hướng dẫn TTHTCĐ</title>
+  <link rel="stylesheet" href="css/guide.css">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="admin-tin">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="content">
+    <p><span class="badge badge--admin">Quản trị</span></p>
+    <h1>4. Đăng tin tức / thông báo</h1>
+    <p>Muốn bài viết hiện trên website công khai (<span class="path">/tin-tuc</span>), phải đăng trong quản trị và đưa về trạng thái <strong>Đã đăng</strong>.</p>
+
+    <h2>Vào đâu?</h2>
+    <ol class="steps">
+      <li>Đăng nhập → <span class="path">/quan-tri</span></li>
+      <li>Menu trái: <strong>CMS → Tin tức</strong> (hoặc <strong>Thông báo</strong>)</li>
+      <li>Đường dẫn thường gặp: <span class="path">/quan-tri/tin-tuc</span></li>
+    </ol>
+
+    <figure class="shot">
+      <img src="images/14-admin-tin-tuc.png" alt="Danh sách tin tức trong admin">
+      <figcaption><strong>Ảnh.</strong> Danh sách tin. Bấm nút thêm mới (thường góc phải / thanh công cụ) để viết bài.</figcaption>
+    </figure>
+
+    <h2>Các bước đăng tin</h2>
+    <ol class="steps">
+      <li>Bấm <strong>Thêm mới</strong> → mở form soạn thảo.</li>
+      <li>Nhập <strong>tiêu đề</strong>, chọn danh mục (nếu có), soạn nội dung.</li>
+      <li>Chọn / upload ảnh đại diện nếu cần → <strong>Lưu</strong> (thường là trạng thái <em>Nháp</em>).</li>
+      <li>Khi xong nội dung: bấm <strong>Gửi duyệt</strong> → <em>Chờ duyệt</em>.</li>
+      <li>Người duyệt (admin/reviewer) mở bài → <strong>Duyệt &amp; đăng</strong> (hoặc Từ chối kèm lý do).</li>
+      <li>Kiểm tra lại trên web: mở <span class="path">/tin-tuc</span> hoặc nút “Xem trên web”.</li>
+    </ol>
+
+    <figure class="shot">
+      <img src="images/14b-admin-tin-tao.png" alt="Form tạo tin">
+      <figcaption><strong>Ảnh.</strong> Form tạo / sửa tin. Sau khi lưu, dùng các nút trạng thái (Gửi duyệt / Duyệt &amp; đăng) ở cột phải hoặc khối xuất bản.</figcaption>
+    </figure>
+
+    <div class="card card--ok">
+      <strong>Luồng trạng thái:</strong> Nháp → Chờ duyệt → Đã đăng<br>
+      Chỉ <em>Đã đăng</em> mới hiện ngoài website.
+    </div>
+
+    <div class="pager">
+      <a href="03-admin-tong-quan.html">← Vào quản trị</a>
+      <a class="primary" href="05-admin-khoa-hoc.html">Tiếp: Khóa học →</a>
+    </div>
+  </main>
+</div>
+<script src="_nav.js"></script>
+</body>
+</html>

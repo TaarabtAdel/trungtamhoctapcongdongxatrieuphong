@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bản đồ nội dung web — Hướng dẫn TTHTCĐ</title>
+  <link rel="stylesheet" href="css/guide.css">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="map-web">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="content">
+    <p><span class="badge badge--common">Bản đồ web</span></p>
+    <h1>Trang nào trên website → quản lý ở đâu?</h1>
+    <p>
+      Phần này giúp cán bộ biết: <strong>muốn sửa chỗ nào trên web thì vào menu quản trị nào</strong>.
+      Đăng nhập tài khoản quản trị → mở đúng đường dẫn bên dưới.
+    </p>
+
+    <div class="card card--tip">
+      Chi tiết từng khối <strong>Trang chủ</strong>: xem <a href="12-map-trang-chu.html">Trang chủ có những phần gì?</a>
+    </div>
+
+    <h2>Bảng tra nhanh (tất cả trang công khai)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Trang trên web</th>
+          <th>URL</th>
+          <th>Quản lý trong admin</th>
+          <th>Đường dẫn admin</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Trang chủ</strong></td>
+          <td><span class="path">/</span></td>
+          <td>Nhiều nguồn (xem trang chi tiết)</td>
+          <td><a href="12-map-trang-chu.html">→ Chi tiết trang chủ</a></td>
+        </tr>
+        <tr>
+          <td><strong>Giới thiệu</strong></td>
+          <td><span class="path">/gioi-thieu</span></td>
+          <td>CMS → <strong>Trang</strong> (trang hệ thống <em>Giới thiệu</em>)</td>
+          <td><span class="path">/quan-tri/pages</span></td>
+        </tr>
+        <tr>
+          <td><strong>Tổ chức – nhân sự</strong></td>
+          <td><span class="path">/to-chuc-nhan-su</span></td>
+          <td>CMS → <strong>Tổ chức – nhân sự</strong></td>
+          <td><span class="path">/quan-tri/staff</span></td>
+        </tr>
+        <tr>
+          <td><strong>Kế hoạch học tập</strong></td>
+          <td><span class="path">/ke-hoach</span></td>
+          <td>CMS → <strong>Kế hoạch học tập</strong><br>
+            + phần giới thiệu đầu trang: CMS → Trang (<em>Kế hoạch… giới thiệu</em>)</td>
+          <td><span class="path">/quan-tri/plans</span><br><span class="path">/quan-tri/pages</span></td>
+        </tr>
+        <tr>
+          <td><strong>Tin tức</strong></td>
+          <td><span class="path">/tin-tuc</span></td>
+          <td>CMS → <strong>Tin tức</strong> (+ Danh mục tin)</td>
+          <td><span class="path">/quan-tri/tin-tuc</span></td>
+        </tr>
+        <tr>
+          <td><strong>Thông báo</strong></td>
+          <td><span class="path">/thong-bao</span></td>
+          <td>CMS → <strong>Thông báo</strong></td>
+          <td><span class="path">/quan-tri/thong-bao</span></td>
+        </tr>
+        <tr>
+          <td><strong>Khóa học</strong></td>
+          <td><span class="path">/khoa-hoc</span></td>
+          <td>LMS → <strong>Khóa học</strong> (bật Công khai)<br>
+            Lọc lĩnh vực: LMS → Phân loại khóa học</td>
+          <td><span class="path">/quan-tri/courses</span></td>
+        </tr>
+        <tr>
+          <td><strong>Lịch học – hoạt động</strong></td>
+          <td><span class="path">/lich</span></td>
+          <td>CMS → <strong>Lịch hoạt động</strong></td>
+          <td><span class="path">/quan-tri/events</span></td>
+        </tr>
+        <tr>
+          <td><strong>Văn bản – tài liệu</strong></td>
+          <td><span class="path">/van-ban</span></td>
+          <td>CMS → <strong>Văn bản – tài liệu</strong></td>
+          <td><span class="path">/quan-tri/documents</span></td>
+        </tr>
+        <tr>
+          <td><strong>Thư viện số</strong></td>
+          <td><span class="path">/thu-vien</span></td>
+          <td>CMS → <strong>Thư viện số</strong> + Danh mục thư viện</td>
+          <td><span class="path">/quan-tri/library</span></td>
+        </tr>
+        <tr>
+          <td><strong>Học tập suốt đời</strong></td>
+          <td><span class="path">/hoc-tap-suot-doi</span></td>
+          <td>CMS → <strong>Trang</strong> (trang <em>Học tập suốt đời</em>)<br>
+            + khối gương: CMS → Gương học tập</td>
+          <td><span class="path">/quan-tri/pages</span></td>
+        </tr>
+        <tr>
+          <td><strong>Gương học tập</strong></td>
+          <td><span class="path">/guong-hoc-tap</span></td>
+          <td>CMS → <strong>Gương học tập</strong></td>
+          <td><span class="path">/quan-tri/exemplary</span></td>
+        </tr>
+        <tr>
+          <td><strong>Hình ảnh – video</strong></td>
+          <td><span class="path">/hinh-anh-video</span></td>
+          <td>CMS → <strong>Hình ảnh – video</strong></td>
+          <td><span class="path">/quan-tri/gallery</span></td>
+        </tr>
+        <tr>
+          <td><strong>Lịch sử địa phương</strong></td>
+          <td><span class="path">/lich-su-dia-phuong</span></td>
+          <td>CMS → <strong>Di tích lịch sử</strong></td>
+          <td><span class="path">/quan-tri/heritage</span></td>
+        </tr>
+        <tr>
+          <td><strong>Liên kết nhanh</strong></td>
+          <td><span class="path">/lien-ket</span></td>
+          <td>CMS → <strong>Trang</strong> (trang <em>Liên kết nhanh</em>)</td>
+          <td><span class="path">/quan-tri/pages</span></td>
+        </tr>
+        <tr>
+          <td><strong>Liên hệ</strong></td>
+          <td><span class="path">/lien-he</span></td>
+          <td>Hệ thống → <strong>Cấu hình website</strong><br>
+            (tab Trung tâm: địa chỉ, SĐT, email · tab Bản đồ)</td>
+          <td><span class="path">/quan-tri/cau-hinh</span></td>
+        </tr>
+        <tr>
+          <td><strong>Đăng ký học</strong> (form xếp lớp)</td>
+          <td><span class="path">/dang-ky</span></td>
+          <td>Hồ sơ vào LMS → <strong>Đăng ký học</strong></td>
+          <td><span class="path">/quan-tri/registrations</span></td>
+        </tr>
+        <tr>
+          <td><strong>Khảo sát nhu cầu</strong></td>
+          <td><span class="path">/khao-sat</span></td>
+          <td>Hộp thư → <strong>Khảo sát nhu cầu</strong></td>
+          <td><span class="path">/quan-tri/surveys</span></td>
+        </tr>
+        <tr>
+          <td><strong>Phản ánh – góp ý</strong></td>
+          <td><span class="path">/gop-y</span></td>
+          <td>Hộp thư → <strong>Phản ánh – góp ý</strong></td>
+          <td><span class="path">/quan-tri/feedback</span></td>
+        </tr>
+        <tr>
+          <td><strong>Đăng nhập / Đăng ký TK</strong></td>
+          <td><span class="path">/dang-nhap</span></td>
+          <td>Tài khoản: Hệ thống → Người dùng<br>
+            Hồ sơ HV/GV: LMS → Học viên / Giáo viên</td>
+          <td><span class="path">/quan-tri/users</span></td>
+        </tr>
+        <tr>
+          <td><strong>Trang tùy chỉnh</strong></td>
+          <td><span class="path">/trang/…</span></td>
+          <td>CMS → <strong>Trang</strong> (thêm trang mới)</td>
+          <td><span class="path">/quan-tri/pages</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Các trang “nội dung chữ” (CMS → Trang)</h2>
+    <p>Vào <span class="path">/quan-tri/pages</span>, mở đúng dòng rồi sửa nội dung (trình soạn thảo), bật <em>Công khai</em>.</p>
+    <table>
+      <thead><tr><th>Tên trong admin</th><th>Hiện ra web</th></tr></thead>
+      <tbody>
+        <tr><td>Giới thiệu</td><td><span class="path">/gioi-thieu</span></td></tr>
+        <tr><td>Kế hoạch học tập — phần giới thiệu</td><td>Đoạn mở đầu <span class="path">/ke-hoach</span></td></tr>
+        <tr><td>Học tập suốt đời</td><td><span class="path">/hoc-tap-suot-doi</span></td></tr>
+        <tr><td>Liên kết nhanh</td><td><span class="path">/lien-ket</span></td></tr>
+      </tbody>
+    </table>
+
+    <h2>Logo, tên trung tâm, footer, menu phụ</h2>
+    <div class="card">
+      <p><strong>Hệ thống → Cấu hình website</strong> (<span class="path">/quan-tri/cau-hinh</span>):</p>
+      <ul>
+        <li><strong>Tab Trung tâm</strong> — tên, logo, favicon, địa chỉ, hotline, email</li>
+        <li><strong>Tab Hero trang chủ</strong> — ảnh banner, tiêu đề, nút CTA, hiện/ẩn tìm kiếm &amp; “Sắp diễn ra”</li>
+        <li><strong>Tab Footer</strong> — dòng chân trang, cột liên kết</li>
+        <li><strong>Tab Địa bàn</strong> — nhãn Xã/Phường, Thôn/Tổ…</li>
+        <li><strong>Tab Bản đồ</strong> — Google Maps trang Liên hệ</li>
+        <li><strong>Tab Email / Bảo mật</strong> — SMTP, reCAPTCHA</li>
+      </ul>
+    </div>
+
+    <div class="pager">
+      <a href="02-website-cong-khai.html">← Website công khai</a>
+      <a class="primary" href="12-map-trang-chu.html">Tiếp: Chi tiết trang chủ →</a>
+    </div>
+  </main>
+</div>
+<script src="_nav.js"></script>
+</body>
+</html>

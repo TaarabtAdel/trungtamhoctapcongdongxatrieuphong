@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2. Website công khai — Hướng dẫn TTHTCĐ</title>
+  <link rel="stylesheet" href="css/guide.css">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="website">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="content">
+    <p><span class="badge badge--common">Bắt đầu</span></p>
+    <h1>2. Website công khai — người dân vào đâu?</h1>
+    <p>Phần này giải thích các trang mọi người xem được <strong>không cần đăng nhập</strong>, và nút nào dẫn tới form / học bài.</p>
+
+    <h2>Menu chính (thanh trắng dưới logo)</h2>
+    <table>
+      <thead><tr><th>Menu</th><th>Đường dẫn</th><th>Dùng để</th></tr></thead>
+      <tbody>
+        <tr><td>Giới thiệu</td><td><span class="path">/gioi-thieu</span>…</td><td>Giới thiệu, tổ chức, kế hoạch…</td></tr>
+        <tr><td>Khóa học</td><td><span class="path">/khoa-hoc</span></td><td>Danh mục khóa, bấm vào từng khóa</td></tr>
+        <tr><td>Lịch học</td><td><span class="path">/lich</span></td><td>Lịch tuần/tháng (dữ liệu từ Quản trị → Lịch)</td></tr>
+        <tr><td>Tin tức</td><td><span class="path">/tin-tuc</span></td><td>Tin đã được duyệt đăng</td></tr>
+        <tr><td>Thư viện số</td><td><span class="path">/thu-vien</span></td><td>Ebook / học liệu</td></tr>
+        <tr><td>Học tập suốt đời</td><td><span class="path">/hoc-tap-suot-doi</span>…</td><td>Gương học tập, hình ảnh…</td></tr>
+        <tr><td>Liên hệ</td><td><span class="path">/lien-he</span></td><td>Địa chỉ, SĐT, form đăng ký / góp ý</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Khóa học — muốn học thì bấm gì?</h2>
+    <ol class="steps">
+      <li>Vào menu <strong>Khóa học</strong> (<span class="path">/khoa-hoc</span>).</li>
+      <li>Bấm vào 1 khóa để xem chi tiết.</li>
+      <li>Nhìn nút lớn màu vàng/cam phía dưới:
+        <ul>
+          <li><strong>Học ngay</strong> → vào xem bài (khóa tự học / công khai hoặc cần đăng nhập)</li>
+          <li><strong>Đăng ký khóa này</strong> → mở form xin xếp lớp</li>
+          <li><strong>Đăng ký trên website nguồn</strong> → mở trang đối tác (khóa nguồn ngoài)</li>
+        </ul>
+      </li>
+    </ol>
+    <figure class="shot">
+      <img src="images/04-khoa-hoc.png" alt="Danh sách khóa học">
+      <figcaption><strong>Ảnh.</strong> Danh sách khóa học công khai. Bấm thẻ khóa để vào trang chi tiết.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="images/05-khoa-hoc-chi-tiet.png" alt="Chi tiết khóa học và nút CTA">
+      <figcaption><strong>Ảnh.</strong> Trang chi tiết khóa — nút hành động chính nằm dưới danh sách bài học. Đọc dòng chữ nhỏ dưới nút để biết có cần đăng nhập hay không.</figcaption>
+    </figure>
+
+    <h2>Muốn đăng ký vào lớp (xếp lớp)</h2>
+    <ol class="steps">
+      <li>Từ trang khóa bấm <strong>Đăng ký khóa này</strong>, hoặc vào <span class="path">/dang-ky</span> / menu Đăng ký.</li>
+      <li>Điền họ tên, SĐT (bắt buộc), email (nên có để nhận thông báo xếp lớp).</li>
+      <li>Chọn khóa mong muốn → <strong>Gửi đăng ký</strong>.</li>
+      <li>Thông báo xanh hiện phía trên form = đã gửi. Chờ trung tâm liên hệ.</li>
+    </ol>
+    <figure class="shot">
+      <img src="images/06-dang-ky-hoc.png" alt="Form đăng ký học">
+      <figcaption><strong>Ảnh.</strong> Form đăng ký học / xếp lớp. Hồ sơ vào hộp thư <em>Quản trị → Đăng ký học</em>.</figcaption>
+    </figure>
+
+    <h2>Xem lịch hoạt động</h2>
+    <p>Menu <strong>Lịch học</strong> → <span class="path">/lich</span>. Lọc theo tuần/tháng/quý hoặc khoảng ngày.</p>
+    <figure class="shot">
+      <img src="images/07-lich.png" alt="Trang lịch">
+      <figcaption><strong>Ảnh.</strong> Lịch công khai. Nội dung do Quản trị viên nhập tại <em>CMS → Lịch hoạt động</em>.</figcaption>
+    </figure>
+
+    <h2>Đọc tin tức</h2>
+    <figure class="shot">
+      <img src="images/08-tin-tuc.png" alt="Danh sách tin tức">
+      <figcaption><strong>Ảnh.</strong> Chỉ hiện tin trạng thái <em>Đã đăng</em>. Tin nháp / chờ duyệt không thấy ở đây.</figcaption>
+    </figure>
+
+    <div class="card card--tip">
+      Cần tra nhanh “trang này sửa ở menu nào?” → xem
+      <a href="11-map-noi-dung-web.html">Bản đồ nội dung web</a>
+      và <a href="12-map-trang-chu.html">chi tiết trang chủ</a>.
+    </div>
+
+    <div class="pager">
+      <a href="01-dang-nhap.html">← Đăng nhập</a>
+      <a class="primary" href="11-map-noi-dung-web.html">Tiếp: Bản đồ nội dung web →</a>
+    </div>
+  </main>
+</div>
+<script src="_nav.js"></script>
+</body>
+</html>

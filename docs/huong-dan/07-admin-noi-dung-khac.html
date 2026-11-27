@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>7. Lịch · Cấu hình · Khác — Hướng dẫn TTHTCĐ</title>
+  <link rel="stylesheet" href="css/guide.css">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="admin-khac">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="content">
+    <p><span class="badge badge--admin">Quản trị</span></p>
+    <h1>7. Lịch hoạt động · Cấu hình · Nội dung khác</h1>
+
+    <h2>Lịch hoạt động (hiện trên /lich)</h2>
+    <ol class="steps">
+      <li>Menu <strong>CMS → Lịch hoạt động</strong></li>
+      <li>URL: <span class="path">/quan-tri/events</span></li>
+      <li>Thêm sự kiện: tiêu đề, ngày, giờ, loại (lớp học / hội nghị / tập huấn…), địa điểm</li>
+      <li>Lưu → kiểm tra ngoài web tại <span class="path">/lich</span> và khối “Sắp diễn ra” trang chủ</li>
+    </ol>
+    <figure class="shot">
+      <img src="images/18-admin-lich.png" alt="Quản lý lịch hoạt động">
+      <figcaption><strong>Ảnh.</strong> Quản trị lịch. Đây là nguồn dữ liệu duy nhất cho trang lịch công khai.</figcaption>
+    </figure>
+
+    <h2>Cấu hình website</h2>
+    <ol class="steps">
+      <li>Menu <strong>Hệ thống → Cấu hình website</strong></li>
+      <li>URL: <span class="path">/quan-tri/cau-hinh</span></li>
+      <li>Chỉnh: tên trung tâm, địa chỉ, hotline, email, logo, banner, bản đồ, SMTP, reCAPTCHA…</li>
+      <li>Lưu cấu hình → F5 trang chủ để xem</li>
+    </ol>
+    <figure class="shot">
+      <img src="images/19-admin-cau-hinh.png" alt="Cấu hình website">
+      <figcaption><strong>Ảnh.</strong> Form cấu hình. Cẩn thận khi sửa tab Email / Bảo mật — sai SMTP sẽ không gửi được thư.</figcaption>
+    </figure>
+
+    <h2>Hộp thư góp ý</h2>
+    <ol class="steps">
+      <li>Menu <strong>Hộp thư → Phản ánh – góp ý</strong> → <span class="path">/quan-tri/feedback</span></li>
+      <li>Mở từng thư → trả lời (nếu có email người gửi, hệ thống có thể gửi mail phản hồi)</li>
+    </ol>
+    <figure class="shot">
+      <img src="images/22-admin-gop-y.png" alt="Hộp thư góp ý">
+      <figcaption><strong>Ảnh.</strong> Góp ý từ form <span class="path">/gop-y</span>.</figcaption>
+    </figure>
+
+    <h2>Các mục CMS khác (tóm tắt)</h2>
+    <table>
+      <thead><tr><th>Menu</th><th>Hiện ra ngoài web</th></tr></thead>
+      <tbody>
+        <tr><td>Trang</td><td>Trang tĩnh /trang/…</td></tr>
+        <tr><td>Kế hoạch học tập</td><td>/ke-hoach</td></tr>
+        <tr><td>Văn bản – tài liệu</td><td>/van-ban</td></tr>
+        <tr><td>Thư viện số + danh mục</td><td>/thu-vien</td></tr>
+        <tr><td>Hình ảnh – video</td><td>/hinh-anh-video</td></tr>
+        <tr><td>Di tích lịch sử</td><td>/lich-su-dia-phuong</td></tr>
+        <tr><td>Gương học tập</td><td>/guong-hoc-tap</td></tr>
+        <tr><td>Tổ chức – nhân sự</td><td>/to-chuc-nhan-su</td></tr>
+      </tbody>
+    </table>
+
+    <div class="card card--warn">
+      <strong>Chỉ tài khoản admin:</strong> Phân quyền, Backup CSDL. Nên backup trước thao tác lớn.
+    </div>
+
+    <div class="pager">
+      <a href="06-admin-lop-dang-ky.html">← Đăng ký · Lớp</a>
+      <a class="primary" href="08-giao-vien.html">Tiếp: Giáo viên →</a>
+    </div>
+  </main>
+</div>
+<script src="_nav.js"></script>
+</body>
+</html>

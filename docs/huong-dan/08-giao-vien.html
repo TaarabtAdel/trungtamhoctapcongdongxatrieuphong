@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8. Cổng giáo viên — Hướng dẫn TTHTCĐ</title>
+  <link rel="stylesheet" href="css/guide.css">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="giao-vien" class="role-teacher">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="content">
+    <p><span class="badge badge--teacher">Giáo viên</span></p>
+    <h1>8. Cổng giáo viên</h1>
+
+    <h2>Vào đâu?</h2>
+    <ol class="steps">
+      <li>Đăng nhập bằng tài khoản giáo viên</li>
+      <li>Hệ thống mở <span class="path">/giao-vien</span></li>
+      <li>Không dùng được /quan-tri — mọi việc giảng dạy nằm ở đây</li>
+    </ol>
+
+    <figure class="shot">
+      <img src="images/30-gv-dashboard.png" alt="Tổng quan giáo viên">
+      <figcaption><strong>Ảnh.</strong> Tổng quan cổng giáo viên. Menu trái: Lịch, Lớp, Điểm danh, Học viên, Khóa học, Thống kê.</figcaption>
+    </figure>
+
+    <h2>Menu và URL</h2>
+    <table>
+      <thead><tr><th>Menu</th><th>Đường dẫn</th><th>Việc làm</th></tr></thead>
+      <tbody>
+        <tr><td>Tổng quan</td><td><span class="path">/giao-vien</span></td><td>Nhìn nhanh</td></tr>
+        <tr><td>Lịch học</td><td><span class="path">/giao-vien/lich-hoc</span></td><td>Buổi liên quan lớp mình</td></tr>
+        <tr><td>Lớp học</td><td><span class="path">/giao-vien/lop-hoc</span></td><td>Danh sách lớp được phân công</td></tr>
+        <tr><td>Điểm danh</td><td><span class="path">/giao-vien/diem-danh</span></td><td>Điểm danh buổi học</td></tr>
+        <tr><td>Học viên</td><td><span class="path">/giao-vien/hoc-vien</span></td><td>HV trong lớp mình</td></tr>
+        <tr><td>Khóa học &amp; bài giảng</td><td><span class="path">/giao-vien/khoa-hoc</span></td><td>Sửa bài giảng khóa mình</td></tr>
+        <tr><td>Thống kê</td><td><span class="path">/giao-vien/thong-ke</span></td><td>Số liệu giảng dạy</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Trước giờ dạy</h2>
+    <ol class="steps">
+      <li>Vào <strong>Lớp học</strong> → mở lớp cần dạy, kiểm tra danh sách HV</li>
+      <li>Thiếu HV? Báo Quản trị viên thêm vào lớp</li>
+      <li>Vào <strong>Khóa học &amp; bài giảng</strong> → cập nhật video / tài liệu nếu cần</li>
+      <li>Xem <strong>Lịch học</strong> để biết giờ / địa điểm</li>
+    </ol>
+    <figure class="shot">
+      <img src="images/31-gv-lop.png" alt="Lớp học giáo viên">
+      <figcaption><strong>Ảnh.</strong> Danh sách lớp của giáo viên.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="images/34-gv-lich.png" alt="Lịch giáo viên">
+      <figcaption><strong>Ảnh.</strong> Lịch học giáo viên.</figcaption>
+    </figure>
+
+    <h2>Điểm danh trong buổi</h2>
+    <ol class="steps">
+      <li>Menu <strong>Điểm danh</strong></li>
+      <li>Chọn đúng buổi → đánh dấu từng học viên → <strong>Lưu</strong></li>
+    </ol>
+    <figure class="shot">
+      <img src="images/32-gv-diem-danh.png" alt="Điểm danh giáo viên">
+      <figcaption><strong>Ảnh.</strong> Màn điểm danh trên cổng giáo viên.</figcaption>
+    </figure>
+
+    <h2>Sửa bài giảng</h2>
+    <ol class="steps">
+      <li><strong>Khóa học &amp; bài giảng</strong> → chọn khóa → Sửa</li>
+      <li>Thêm / sắp xếp bài: Video, Tài liệu, Bài đọc, Kiểm tra</li>
+      <li>Lưu lại</li>
+    </ol>
+    <figure class="shot">
+      <img src="images/33-gv-khoa-hoc.png" alt="Khóa học giáo viên">
+      <figcaption><strong>Ảnh.</strong> Khóa / bài giảng giáo viên được phân công.</figcaption>
+    </figure>
+
+    <div class="card card--tip">
+      Cần tạo khóa mới từ đầu, mở tài khoản HV, hoặc đăng tin website → nhờ <strong>Quản trị viên</strong>.
+    </div>
+
+    <div class="pager">
+      <a href="07-admin-noi-dung-khac.html">← Quản trị (lịch/cấu hình)</a>
+      <a class="primary" href="09-hoc-vien.html">Tiếp: Học viên →</a>
+    </div>
+  </main>
+</div>
+<script src="_nav.js"></script>
+</body>
+</html>

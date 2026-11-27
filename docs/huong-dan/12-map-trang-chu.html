@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trang chủ có những phần gì? — Hướng dẫn TTHTCĐ</title>
+  <link rel="stylesheet" href="css/guide.css">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="map-home">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="content">
+    <p><span class="badge badge--common">Bản đồ web</span></p>
+    <h1>Trang chủ — từng khối quản lý ở đâu?</h1>
+    <p>Trang chủ (<span class="path">/</span>) ghép nhiều nguồn. Muốn đổi một ô nào, vào đúng chỗ trong bảng dưới.</p>
+
+    <figure class="shot">
+      <img src="images/01-trang-chu.png" alt="Trang chủ">
+      <figcaption><strong>Ảnh.</strong> Phần trên trang chủ: topbar, logo/menu, banner (hero), khối “Sắp diễn ra”, lối tắt nhanh.</figcaption>
+    </figure>
+
+    <h2>1. Thanh trên cùng (topbar)</h2>
+    <table>
+      <thead><tr><th>Thành phần</th><th>Quản lý ở đâu</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Link “Cổng dịch vụ công”, “Cổng thông tin xã”</td>
+          <td>Thường cố định trong giao diện / cấu hình liên kết — nếu cần đổi URL, nhờ kỹ thuật hoặc kiểm tra Cấu hình</td>
+        </tr>
+        <tr>
+          <td><strong>Đăng nhập / Đăng ký</strong></td>
+          <td>Không sửa nội dung — dẫn tới <span class="path">/dang-nhap</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>2. Logo + menu chính</h2>
+    <table>
+      <thead><tr><th>Thành phần</th><th>Quản lý ở đâu</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Logo, tên “TRUNG TÂM…”, “xã Triệu Phong”</td>
+          <td><strong>Hệ thống → Cấu hình website</strong> → tab <em>Trung tâm</em><br><span class="path">/quan-tri/cau-hinh</span></td>
+        </tr>
+        <tr>
+          <td>Các mục menu (Giới thiệu, Khóa học…)</td>
+          <td>Cố định theo hệ thống — mỗi mục trỏ tới trang tương ứng trong <a href="11-map-noi-dung-web.html">bảng tra trang web</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>3. Banner (Hero)</h2>
+    <table>
+      <thead><tr><th>Thành phần</th><th>Quản lý ở đâu</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Ảnh nền banner</td>
+          <td>Cấu hình → tab <strong>Hero trang chủ</strong> → upload ảnh</td>
+        </tr>
+        <tr>
+          <td>Dòng chữ nhỏ (eyebrow), tiêu đề, mô tả</td>
+          <td>Cùng tab <strong>Hero trang chủ</strong></td>
+        </tr>
+        <tr>
+          <td>Ô “Tìm khóa học”</td>
+          <td>Tab Hero → bật/tắt “Hiện ô tìm khóa học”</td>
+        </tr>
+        <tr>
+          <td>Nút vàng / nút trắng (CTA)</td>
+          <td>Tab Hero → nhãn + URL nút 1, nút 2</td>
+        </tr>
+        <tr>
+          <td>Khối <strong>Sắp diễn ra</strong> (bên phải banner)</td>
+          <td>
+            · Bật/tắt: tab Hero → “Hiện khối Sắp diễn ra”<br>
+            · Nội dung sự kiện: <strong>CMS → Lịch hoạt động</strong> <span class="path">/quan-tri/events</span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. Lối tắt nhanh (6 ô)</h2>
+    <p>Các ô: Đăng ký học, Khóa học, Lịch học, Thư viện số, Khảo sát, Góp ý — dẫn tới form/trang có sẵn. Nội dung label cố định trong giao diện; <strong>dữ liệu phía sau</strong> quản lý theo từng trang đích (xem bảng tra).</p>
+
+    <h2>5. Tin tức &amp; thông báo</h2>
+    <table>
+      <thead><tr><th>Thành phần</th><th>Quản lý ở đâu</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Tin nổi bật + carousel tin</td>
+          <td><strong>CMS → Tin tức</strong> — bài <em>Đã đăng</em>; tin gắn nổi bật (featured) ưu tiên ô lớn<br><span class="path">/quan-tri/tin-tuc</span></td>
+        </tr>
+        <tr>
+          <td>Cột <strong>Thông báo</strong> (bên phải)</td>
+          <td><strong>CMS → Thông báo</strong> — bài <em>Đã đăng</em><br><span class="path">/quan-tri/thong-bao</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>6. Gương học tập (khối trang chủ)</h2>
+    <table>
+      <thead><tr><th>Thành phần</th><th>Quản lý ở đâu</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Slider / danh sách gương</td>
+          <td><strong>CMS → Gương học tập</strong><br><span class="path">/quan-tri/exemplary</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>7. Khóa học đang mở</h2>
+    <table>
+      <thead><tr><th>Thành phần</th><th>Quản lý ở đâu</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Danh sách khóa + pill lĩnh vực</td>
+          <td>
+            · Khóa: <strong>LMS → Khóa học</strong> (bật Công khai)<br>
+            · Nhãn lĩnh vực: <strong>LMS → Phân loại khóa học</strong> + field Lĩnh vực trên từng khóa
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>8. Lịch tuần này</h2>
+    <table>
+      <thead><tr><th>Thành phần</th><th>Quản lý ở đâu</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Các ô theo ngày trong tuần</td>
+          <td><strong>CMS → Lịch hoạt động</strong> — sự kiện có ngày thuộc tuần hiện tại<br><span class="path">/quan-tri/events</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>9. Học liệu mở (thư viện)</h2>
+    <table>
+      <thead><tr><th>Thành phần</th><th>Quản lý ở đâu</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Sách / học liệu trên trang chủ</td>
+          <td><strong>CMS → Thư viện số</strong><br><span class="path">/quan-tri/library</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>10. Văn bản mới ban hành</h2>
+    <table>
+      <thead><tr><th>Thành phần</th><th>Quản lý ở đâu</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Danh sách văn bản</td>
+          <td><strong>CMS → Văn bản – tài liệu</strong><br><span class="path">/quan-tri/documents</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>11. Chân trang (footer)</h2>
+    <table>
+      <thead><tr><th>Thành phần</th><th>Quản lý ở đâu</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Tên, địa chỉ, SĐT, email</td>
+          <td>Cấu hình → tab <strong>Trung tâm</strong> (+ Footer)</td>
+        </tr>
+        <tr>
+          <td>Cột Chuyên mục / Học tập trực tuyến</td>
+          <td>Cấu hình → tab <strong>Footer</strong> (bật/tắt cột, danh sách link)</td>
+        </tr>
+        <tr>
+          <td>Dòng bản quyền</td>
+          <td>Tab Footer → copyright / credit</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="card card--ok">
+      <strong>Mẹo vận hành:</strong> Khi dân hỏi “sao trang chủ chưa có tin/lịch/khóa?”, kiểm tra lần lượt:
+      (1) đã tạo trong đúng menu chưa, (2) đã <em>Công khai / Đã đăng</em> chưa, (3) ngày sự kiện có trong tuần này không.
+    </div>
+
+    <div class="pager">
+      <a href="11-map-noi-dung-web.html">← Bản đồ tất cả trang</a>
+      <a class="primary" href="03-admin-tong-quan.html">Sang phần Quản trị →</a>
+    </div>
+  </main>
+</div>
+<script src="_nav.js"></script>
+</body>
+</html>
