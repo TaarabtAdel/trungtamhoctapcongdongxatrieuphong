@@ -30,14 +30,15 @@ Các mốc nghiệp vụ dưới đây là **timeline sản xuất nội bộ** 
 
 Các commit được tổ chức theo feature (xem `git log --oneline` trên repo):
 
-1. `chore:` scaffold Laravel + Docker  
-2. `feat(auth):` đăng nhập / phân quyền / portal  
-3. `feat(cms):` module nội dung public + admin  
-4. `feat(lms):` khóa học, lớp, điểm danh, đăng ký  
-5. `feat(portal):` giáo viên & học viên + lesson player  
-6. `feat(settings):` cấu hình website, SEO, email, bảo mật  
-7. `feat(ux):` delivery/access, đăng ký HV, UI hoàn thiện  
-8. `docs:` đặc tả, kiến trúc, SBOM, hồ sơ bàn giao, hướng dẫn  
+1. `chore: scaffold Laravel 10 + Docker Compose (PHP 8.1 / MySQL 8)`  
+2. `feat(auth): dang nhap chung, dang ky HV, quen mat khau, phan quyen role`  
+3. `feat(db): migrations, models va seed du lieu Trieu Phong`  
+4. `feat(cms): module noi dung cong khai va quan tri (...)`  
+5. `feat(lms): khoa hoc, lop, diem danh, giao vien, hoc vien, dang ky`  
+6. `feat(portal): cong giao vien va hoc vien, lesson player, tien do hoc`  
+7. `feat(settings): cau hinh website, SEO, SMTP, reCAPTCHA, phan quyen, backup`  
+8. `feat(ux): hoan thien delivery/access khoa hoc, UI admin/public, import tools`  
+9. `docs: dac ta, kien truc, bang ke thu vien, ho so ban giao va huong dan su dung`
 
 ## 4. Cách kiểm chứng trên GitHub
 
