@@ -1,19 +1,14 @@
-# Hướng dẫn sử dụng — PDF
+# Hướng dẫn sử dụng — bản ebook
 
-Xuất từ HTML `docs/huong-dan/` (kèm ảnh minh họa). Mỗi chương một file để in / chỉnh riêng.
+## Nên dùng (1 file)
 
-| File | Nội dung |
+| File | Dùng khi |
 |------|----------|
-| `00-trang-chu-huong-dan.pdf` | Mục lục / chọn vai trò |
-| `01-dang-nhap.pdf` | Đăng nhập / Đăng ký |
-| `02-website-cong-khai.pdf` | Website công khai |
-| `03-admin-tong-quan.pdf` | Vào quản trị |
-| `04-admin-tin-tuc.pdf` | Đăng tin / thông báo |
-| `05-admin-khoa-hoc.pdf` | Khóa học LMS |
-| `06-admin-lop-dang-ky.pdf` | Đăng ký · Lớp · Điểm danh |
-| `07-admin-noi-dung-khac.pdf` | Lịch · Cấu hình · Khác |
-| `08-giao-vien.pdf` | Cổng giáo viên |
-| `09-hoc-vien.pdf` | Cổng học viên |
-| `10-faq.pdf` | Câu hỏi thường gặp |
-| `11-map-noi-dung-web.pdf` | Bản đồ trang web → admin |
-| `12-map-trang-chu.pdf` | Chi tiết khối trang chủ |
+| **`Huong-dan-su-dung-TTHTCD-ebook.pdf`** | In / gửi Bên A / đọc trên máy (57 trang, đủ ảnh) |
+| **`Huong-dan-su-dung-TTHTCD.epub`** | Đọc trên điện thoại / iBooks / Kindle (app hỗ trợ EPUB) |
+
+## PDF tách chương (tuỳ chọn)
+
+Các file `00`–`12`… vẫn giữ nếu cần chỉnh / in từng phần.
+
+Nguồn HTML: `docs/huong-dan/*.html`
