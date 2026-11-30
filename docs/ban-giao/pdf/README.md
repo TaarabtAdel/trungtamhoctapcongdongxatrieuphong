@@ -1,6 +1,10 @@
-# PDF bàn giao (tách riêng)
+# PDF bàn giao
 
-Mỗi file một phần — làm đẹp / in độc lập.
+## Bản gộp (nên dùng)
+
+**`Ho-so-ban-giao-TTHTCD-gop.pdf`** — 1 file, trang đầu là mục lục + bookmark.
+
+## PDF tách phần (giữ nguyên)
 
 | File | Nội dung |
 |------|----------|
@@ -12,6 +16,3 @@ Mỗi file một phần — làm đẹp / in độc lập.
 | `06a-thu-vien-ben-thu-ba.pdf` | Bảng kê thư viện (từ hàng STT) |
 | `06b-cam-ket-ban-quyen.pdf` | Cam kết bản quyền |
 | `06c-ho-so-noi-bo.pdf` | Hồ sơ nội bộ |
-
-**Không xuất PDF:** sheet Biên bản bàn giao — giữ Excel gốc để in/ký.  
-**Thư viện:** đã bỏ các ô thông tin đầu, chỉ từ STT.
