@@ -1,22 +1,27 @@
-# Tài liệu thiết kế kiến trúc
+# Tài liệu kiến trúc hệ thống
 
 **Sản phẩm:** TTHTCĐ Triệu Phong (Laravel CMS/LMS)  
-**Phiên bản:** 1.0 · 27/11/2026 · TPT SOFTWARE  
+**Đơn vị thiết kế:** TPT SOFTWARE (Bên B) — tự nghiên cứu, xây dựng  
+**Phiên bản:** 1.1 · 30/11/2026  
 
 ---
 
 ## 1. Kiến trúc tổng quan
 
+Hệ thống kiến trúc **monolith có phân tầng** (Laravel MVC + Support), tách cổng theo role, CSDL quan hệ MySQL, lưu file upload trên disk.
+
 ```
 ┌─────────────────────────────────────────────────────────┐
 │  Trình duyệt (Public / Admin / GV / HV)                 │
 └─────────────┬───────────────────────────────▲───────────┘
-              │ HTTP                           │
+              │ HTTPS / HTTP                   │
 ┌─────────────▼───────────────────────────────┴───────────┐
 │  Laravel 10 (PHP 8.1) — app container                   │
 │  Routes: web / admin / teacher / student                │
-│  Controllers → Models → MySQL 8                         │
-│  Storage: uploads (storage/app/public)                  │
+│  Middleware: auth, role, admin.permission, security     │
+│  Controllers → Support/Domain → Eloquent → MySQL 8      │
+│  Storage: uploads (storage/app/public → public/storage) │
+│  Mail (SMTP) · reCAPTCHA (optional) · Backup CSDL       │
 └─────────────────────────────────────────────────────────┘
 ```
 
@@ -86,9 +91,23 @@ Form `/dang-ky` → `registrations` → Admin xếp vào `classes` → HV học 
 - Production: PHP-FPM/Apache + MySQL; `storage:link`; cấu hình SMTP/reCAPTCHA trong admin  
 - Mã nguồn GitHub: nhánh `main` / tag phiên bản bàn giao  
 
-## 8. Tài liệu liên quan
+## 8. Sơ đồ quan hệ dữ liệu (ER rút gọn)
 
-- Đặc tả: `01-dac-ta-yeu-cau.md`  
-- Thư viện bên thứ ba: `03-thu-vien-ben-thu-ba.xlsx`  
-- Hướng dẫn vận hành: `docs/huong-dan/`  
-- Timeline phát triển: `04-lich-su-phat-trien.md`  
+```
+users ──┬── teachers
+        └── students ────┬── class_student (pivot) ── classes ── class_sessions
+                         └── course_progress ── courses ── classes
+courses ── course_taxonomies / program_groups
+posts ── post_categories          registrations → (enroll) classes
+site_settings · role_permissions · documents · library_items · …
+```
+
+## 9. Tài liệu liên quan (bộ hợp đồng)
+
+| Hạng mục | File |
+|----------|------|
+| Phân tích đặc tả chức năng | `03-phan-tich-dac-ta-chuc-nang.md`, `01-dac-ta-yeu-cau.md` |
+| Wireframe / Prototype | `05-wireframe-prototype.html` |
+| Thư viện bên thứ ba | `Ho-so-ban-giao-TTHTCD-TrieuPhong.xlsx` |
+| Hướng dẫn vận hành | `docs/huong-dan/` |
+| Lịch sử phát triển | `04-lich-su-phat-trien.md` |

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframe / Prototype — TTHTCĐ Triệu Phong | TPT SOFTWARE</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #5c5c5c;
+    --line: #222;
+    --fill: #f2f2f2;
+    --accent: #2c5282;
+    --paper: #fff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "Be Vietnam Pro", system-ui, sans-serif;
+    color: var(--ink);
+    background: #e8e8e8;
+    line-height: 1.45;
+  }
+  .doc {
+    max-width: 980px;
+    margin: 24px auto 64px;
+    background: var(--paper);
+    padding: 40px 48px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.08);
+  }
+  h1 { font-size: 1.55rem; margin: 0 0 8px; color: var(--accent); }
+  h2 { font-size: 1.15rem; margin: 36px 0 12px; border-bottom: 2px solid var(--ink); padding-bottom: 6px; }
+  h3 { font-size: 1rem; margin: 20px 0 8px; }
+  .meta { color: var(--muted); font-size: .92rem; margin-bottom: 20px; }
+  .meta strong { color: var(--ink); }
+  p, li { font-size: .95rem; }
+  .note {
+    background: #f7fafc;
+    border-left: 4px solid var(--accent);
+    padding: 10px 14px;
+    margin: 16px 0;
+    font-size: .9rem;
+  }
+  /* Wireframe chrome */
+  .wf {
+    border: 2px solid var(--line);
+    background: #fff;
+    margin: 12px 0 28px;
+    max-width: 720px;
+  }
+  .wf-bar {
+    border-bottom: 2px solid var(--line);
+    padding: 8px 12px;
+    font-size: .75rem;
+    letter-spacing: .02em;
+    display: flex;
+    justify-content: space-between;
+    background: var(--fill);
+    font-weight: 600;
+  }
+  .wf-label {
+    display: inline-block;
+    font-size: .72rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  .box {
+    border: 1.5px dashed #666;
+    background: var(--fill);
+    min-height: 28px;
+    padding: 8px 10px;
+    font-size: .8rem;
+    color: #333;
+  }
+  .box.solid { border-style: solid; background: #ddd; }
+  .box.hero { min-height: 110px; display: flex; align-items: center; justify-content: center; font-weight: 600; }
+  .row { display: flex; gap: 10px; }
+  .row > * { flex: 1; }
+  .pad { padding: 12px; }
+  .nav { display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: .78rem; padding: 8px 12px; border-bottom: 1px solid #999; }
+  .nav span { border-bottom: 1px solid #999; padding-bottom: 1px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .sidebar-layout { display: grid; grid-template-columns: 160px 1fr; min-height: 220px; }
+  .sidebar {
+    border-right: 2px solid var(--line);
+    background: #ececec;
+    padding: 10px 8px;
+    font-size: .75rem;
+  }
+  .sidebar div { padding: 5px 6px; margin-bottom: 2px; border: 1px solid transparent; }
+  .sidebar .on { background: #fff; border-color: #666; font-weight: 600; }
+  .btn {
+    display: inline-block;
+    border: 1.5px solid var(--line);
+    padding: 6px 14px;
+    font-size: .78rem;
+    background: #fff;
+    font-weight: 600;
+  }
+  .btn.primary { background: #333; color: #fff; }
+  .field { margin-bottom: 8px; }
+  .field .box { min-height: 22px; }
+  table.fields { width: 100%; border-collapse: collapse; font-size: .8rem; }
+  table.fields td { border: 1px solid #999; padding: 6px 8px; }
+  table.fields tr:first-child { background: #ddd; font-weight: 600; }
+  .toc a { color: var(--accent); }
+  .toc li { margin: 4px 0; }
+  .proto-ref { font-size: .85rem; color: var(--muted); margin-top: -6px; margin-bottom: 16px; }
+  @media print {
+    body { background: #fff; }
+    .doc { box-shadow: none; margin: 0; padding: 16px; max-width: none; }
+    .wf { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="doc">
+  <h1>Bản thiết kế giao diện (Wireframe / Prototype)</h1>
+  <div class="meta">
+    <strong>Sản phẩm:</strong> Website CMS/LMS — Trung tâm Học tập cộng đồng xã Triệu Phong<br>
+    <strong>Đơn vị thiết kế:</strong> TPT SOFTWARE (Bên B) — tự nghiên cứu, xây dựng<br>
+    <strong>Phiên bản:</strong> 1.0 · 30/11/2026<br>
+    <strong>Mức fidelity:</strong> Wireframe kết cấu (low-fi) → Prototype màn hình thật (ảnh trong <code>docs/huong-dan/images/</code>)
+  </div>
+
+  <div class="note">
+    Tài liệu này thể hiện bố cục màn hình do Bên B thiết kế trước/trong quá trình phát triển.
+    Wireframe mô tả vùng chức năng; prototype thực tế là các ảnh chụp hệ thống đã triển khai (cùng cấu trúc vùng).
+  </div>
+
+  <h2>Mục lục màn hình</h2>
+  <ol class="toc">
+    <li><a href="#wf-home">WF-01 Trang chủ (Public)</a></li>
+    <li><a href="#wf-course">WF-02 Danh sách &amp; chi tiết khóa học</a></li>
+    <li><a href="#wf-auth">WF-03 Đăng nhập / Đăng ký tài khoản</a></li>
+    <li><a href="#wf-admin">WF-04 Khung quản trị (sidebar + list + form)</a></li>
+    <li><a href="#wf-learn">WF-05 Lesson player học viên</a></li>
+    <li><a href="#wf-teacher">WF-06 Cổng giáo viên</a></li>
+    <li><a href="#proto">Đối chiếu Prototype (ảnh thật)</a></li>
+  </ol>
+
+  <h2 id="wf-home">WF-01 — Trang chủ</h2>
+  <p class="proto-ref">Prototype: <code>docs/huong-dan/images/01-trang-chu.png</code></p>
+  <div class="wf">
+    <div class="wf-bar"><span>PUBLIC · /</span><span>Desktop ~1200px</span></div>
+    <div class="nav">
+      <span>Logo + Tên TT</span>
+      <span>Giới thiệu</span>
+      <span>Tin tức</span>
+      <span>Khóa học</span>
+      <span>Lịch</span>
+      <span>Thư viện</span>
+      <span>Đăng nhập</span>
+    </div>
+    <div class="pad">
+      <div class="wf-label">Hero full-bleed</div>
+      <div class="box hero solid">Ảnh / tiêu đề đơn vị · CTA phụ (nếu có)</div>
+      <div style="height:12px"></div>
+      <div class="wf-label">Khối nội dung (cấu hình được)</div>
+      <div class="grid-3">
+        <div class="box">Tin / Thông báo<br><small>card × n</small></div>
+        <div class="box">Khóa học nổi bật<br><small>card × n</small></div>
+        <div class="box">Lịch tuần<br><small>danh sách sự kiện</small></div>
+      </div>
+      <div style="height:10px"></div>
+      <div class="grid-2">
+        <div class="box">Thư viện / Văn bản</div>
+        <div class="box">Gương học tập</div>
+      </div>
+    </div>
+    <div class="box" style="border:none;border-top:2px solid #222;border-radius:0">Footer · liên hệ · bản đồ · liên kết</div>
+  </div>
+
+  <h2 id="wf-course">WF-02 — Khóa học</h2>
+  <p class="proto-ref">Prototype: <code>04-khoa-hoc.png</code>, <code>05-khoa-hoc-chi-tiet.png</code></p>
+  <div class="row" style="align-items:flex-start;gap:20px;flex-wrap:wrap">
+    <div class="wf" style="flex:1;min-width:280px;margin:0">
+      <div class="wf-bar"><span>PUBLIC · /khoa-hoc</span></div>
+      <div class="pad">
+        <div class="box solid" style="margin-bottom:10px">Tiêu đề trang + bộ lọc / taxonomy</div>
+        <div class="grid-2">
+          <div class="box">Cover<br>Tên khóa<br><span class="btn">Xem</span></div>
+          <div class="box">Cover<br>Tên khóa<br><span class="btn">Xem</span></div>
+          <div class="box">Cover<br>Tên khóa<br><span class="btn">Xem</span></div>
+          <div class="box">Cover<br>Tên khóa<br><span class="btn">Xem</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="wf" style="flex:1;min-width:280px;margin:0">
+      <div class="wf-bar"><span>PUBLIC · /khoa-hoc/{slug}</span></div>
+      <div class="pad">
+        <div class="box hero">Ảnh bìa + tên khóa</div>
+        <div style="height:8px"></div>
+        <div class="box">Mô tả · mục tiêu</div>
+        <div style="height:8px"></div>
+        <div class="box">Danh sách bài học (lessons)</div>
+        <div style="height:10px"></div>
+        <span class="btn primary">CTA: Học ngay / Đăng ký / Link</span>
+        <div style="margin-top:8px;font-size:.75rem;color:#555">CTA phụ thuộc delivery + access</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="wf-auth">WF-03 — Đăng nhập / Đăng ký</h2>
+  <p class="proto-ref">Prototype: <code>02-dang-nhap.png</code>, <code>03-dang-ky-tai-khoan.png</code></p>
+  <div class="wf" style="max-width:420px">
+    <div class="wf-bar"><span>AUTH · /dang-nhap</span></div>
+    <div class="pad">
+      <div class="box solid" style="text-align:center;margin-bottom:12px">Logo · Tab Đăng nhập | Đăng ký</div>
+      <div class="field"><div class="wf-label">Email hoặc SĐT</div><div class="box">________________</div></div>
+      <div class="field"><div class="wf-label">Mật khẩu</div><div class="box">________________</div></div>
+      <div style="margin:12px 0"><span class="btn primary">Đăng nhập</span></div>
+      <div style="font-size:.75rem">Quên mật khẩu · Đăng ký tài khoản HV</div>
+    </div>
+  </div>
+
+  <h2 id="wf-admin">WF-04 — Quản trị (layout chuẩn)</h2>
+  <p class="proto-ref">Prototype: <code>10-admin-dashboard.png</code>, <code>11-admin-courses.png</code>, <code>12-admin-course-create.png</code></p>
+  <div class="wf" style="max-width:860px">
+    <div class="wf-bar"><span>ADMIN · /quan-tri/*</span><span>Bootstrap 4 + Select2 + TinyMCE</span></div>
+    <div class="sidebar-layout">
+      <div class="sidebar">
+        <div style="font-weight:700;margin-bottom:8px">MENU</div>
+        <div class="on">Tổng quan</div>
+        <div>LMS ▾</div>
+        <div style="padding-left:14px">Khóa học</div>
+        <div style="padding-left:14px">Lớp học</div>
+        <div>CMS ▾</div>
+        <div style="padding-left:14px">Tin tức</div>
+        <div>Hộp thư</div>
+        <div>Hệ thống</div>
+      </div>
+      <div class="pad">
+        <div class="wf-label">List view</div>
+        <div class="box solid" style="margin-bottom:8px">Toolbar: Tìm kiếm · Thêm mới · Lọc</div>
+        <table class="fields">
+          <tr><td>Tiêu đề</td><td>Trạng thái</td><td>Ngày</td><td>Thao tác</td></tr>
+          <tr><td>…………</td><td>đã đăng</td><td>…</td><td>Sửa | Xóa</td></tr>
+          <tr><td>…………</td><td>nháp</td><td>…</td><td>Sửa | Xóa</td></tr>
+          <tr><td>…………</td><td>chờ duyệt</td><td>…</td><td>Duyệt | Từ chối</td></tr>
+        </table>
+        <div style="height:16px"></div>
+        <div class="wf-label">Form view (ví dụ khóa học)</div>
+        <div class="field"><div class="wf-label">Tiêu đề *</div><div class="box">[ input ]</div></div>
+        <div class="grid-2">
+          <div class="field"><div class="wf-label">Delivery</div><div class="box">[ select2 ]</div></div>
+          <div class="field"><div class="wf-label">Access</div><div class="box">[ select2 ]</div></div>
+        </div>
+        <div class="field"><div class="wf-label">Nội dung / bài học</div><div class="box" style="min-height:64px">[ TinyMCE / repeater lessons ]</div></div>
+        <span class="btn primary">Lưu</span>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="wf-learn">WF-05 — Học viên · Lesson player</h2>
+  <p class="proto-ref">Prototype: <code>40-hv-dashboard.png</code>, <code>43-hv-hoc-bai.png</code></p>
+  <div class="wf" style="max-width:860px">
+    <div class="wf-bar"><span>STUDENT · /hoc/{slug}/{lesson?}</span></div>
+    <div class="sidebar-layout" style="grid-template-columns: 200px 1fr">
+      <div class="sidebar">
+        <div style="font-weight:700;margin-bottom:6px">Mục lục bài</div>
+        <div class="on">Bài 1 · …</div>
+        <div>Bài 2 · …</div>
+        <div>Bài 3 · …</div>
+        <div style="margin-top:12px;font-size:.7rem;color:#444">Tiến độ: ██░░ 40%</div>
+      </div>
+      <div class="pad">
+        <div class="box solid" style="margin-bottom:8px">Tiêu đề bài học</div>
+        <div class="box" style="min-height:140px">Nội dung bài (HTML đã sanitize) / media</div>
+        <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+          <span class="btn">← Bài trước</span>
+          <span class="btn primary">Hoàn thành bài</span>
+          <span class="btn">Bài sau →</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="wf-teacher">WF-06 — Cổng giáo viên</h2>
+  <p class="proto-ref">Prototype: <code>30-gv-dashboard.png</code>, <code>32-gv-diem-danh.png</code></p>
+  <div class="wf" style="max-width:860px">
+    <div class="wf-bar"><span>TEACHER · /giao-vien/*</span></div>
+    <div class="sidebar-layout">
+      <div class="sidebar">
+        <div class="on">Tổng quan</div>
+        <div>Lớp của tôi</div>
+        <div>Điểm danh</div>
+        <div>Khóa học</div>
+        <div>Học viên</div>
+        <div>Lịch</div>
+      </div>
+      <div class="pad">
+        <div class="box solid" style="margin-bottom:10px">Lớp được phân công (scoped)</div>
+        <table class="fields">
+          <tr><td>Học viên</td><td>Có mặt</td><td>Vắng</td><td>Ghi chú</td></tr>
+          <tr><td>HV A</td><td>☐</td><td>☐</td><td>…</td></tr>
+          <tr><td>HV B</td><td>☐</td><td>☐</td><td>…</td></tr>
+        </table>
+        <div style="margin-top:10px"><span class="btn primary">Lưu điểm danh</span></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="proto">Đối chiếu Prototype (màn hình thật)</h2>
+  <p>Sau khi hiện thực, Bên B chụp prototype/UI thật làm bằng chứng thiết kế đã được hiện thực hóa:</p>
+  <table class="fields">
+    <tr><td>Wireframe</td><td>Ảnh prototype</td><td>Ghi chú</td></tr>
+    <tr><td>WF-01 Trang chủ</td><td>01-trang-chu.png</td><td>Hero + khối nội dung</td></tr>
+    <tr><td>WF-02 Khóa học</td><td>04-khoa-hoc*.png, 05-*.png</td><td>List + detail + CTA</td></tr>
+    <tr><td>WF-03 Auth</td><td>02-dang-nhap.png, 03-dang-ky-*.png</td><td>Tab login/register</td></tr>
+    <tr><td>WF-04 Admin</td><td>10–22 admin-*.png</td><td>Sidebar CMS/LMS</td></tr>
+    <tr><td>WF-05 Học viên</td><td>40–43 hv-*.png</td><td>Player + tiến độ</td></tr>
+    <tr><td>WF-06 Giáo viên</td><td>30–35 gv-*.png</td><td>Scoped lớp / điểm danh</td></tr>
+  </table>
+  <p style="margin-top:16px;font-size:.9rem;color:var(--muted)">
+    Thư mục ảnh: <code>docs/huong-dan/images/</code> · Hướng dẫn vận hành: <code>docs/huong-dan/</code>
+  </p>
+
+  <h2>Sitemap chức năng (prototype điều hướng)</h2>
+  <pre style="background:#f5f5f5;padding:14px;font-size:.78rem;overflow:auto;border:1px solid #ccc">/
+├── (public pages) gioi-thieu, tin-tuc, khoa-hoc, lich, van-ban, thu-vien, …
+├── dang-ky, khao-sat, gop-y
+├── dang-nhap → /quan-tri | /giao-vien | /hoc-vien
+├── quan-tri/  (CMS + LMS + Hộp thư + Hệ thống)
+├── giao-vien/ (lớp, điểm danh, khóa, HV, lịch)
+├── hoc-vien/  (dashboard, khóa của tôi, lịch)
+└── hoc/{course}/{lesson?}  (player)</pre>
+
+  <p style="margin-top:32px;font-size:.85rem;color:var(--muted)">
+    © Thiết kế giao diện thuộc hồ sơ sáng tạo phần mềm — TPT SOFTWARE · Tài liệu bàn giao cho Bên A.
+  </p>
+</div>
+</body>
+</html>
