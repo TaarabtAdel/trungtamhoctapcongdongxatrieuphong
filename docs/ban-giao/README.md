@@ -2,7 +2,7 @@
 
 Bộ tài liệu chứng minh quá trình sáng tạo / bàn giao phần mềm do **TPT SOFTWARE (Bên B)** tự nghiên cứu, thiết kế và xây dựng.
 
-**Bản in (PDF gộp):** [TTHTCD-TrieuPhong-Ho-so-ban-giao.pdf](TTHTCD-TrieuPhong-Ho-so-ban-giao.pdf) — mở và File → Print.
+**Bản in (PDF tách riêng):** thư mục [`pdf/`](pdf/) — mỗi phần một file để làm đẹp / in độc lập.
 
 ## Đối chiếu điều khoản tài liệu thiết kế
 
