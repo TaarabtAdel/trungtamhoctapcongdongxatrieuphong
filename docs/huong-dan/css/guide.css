@@ -221,7 +221,12 @@ th { background: #e8eef5; }
   .content { padding: 1.1rem 1rem 3rem; }
 }
 @media print {
-  .sidebar { display: none; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { background: #fff; }
+  .sidebar, .pager { display: none !important; }
   .layout { display: block; }
-  .shot { break-inside: avoid; box-shadow: none; }
+  .content { max-width: none; padding: 0; }
+  .hero, .card, .shot, .cards a.tile, table { box-shadow: none; }
+  .shot { break-inside: avoid; page-break-inside: avoid; }
+  .shot img { max-height: 480px; object-fit: contain; object-position: top; }
 }
