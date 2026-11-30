@@ -109,10 +109,39 @@
   .toc a { color: var(--accent); }
   .toc li { margin: 4px 0; }
   .proto-ref { font-size: .85rem; color: var(--muted); margin-top: -6px; margin-bottom: 16px; }
+  .proto-shots {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 14px;
+    margin: 0 0 28px;
+  }
+  .proto-shot {
+    border: 1px solid #ccc;
+    background: #fff;
+    break-inside: avoid;
+  }
+  .proto-shot figcaption {
+    font-size: .78rem;
+    color: var(--muted);
+    padding: 6px 10px;
+    border-top: 1px solid #ddd;
+    background: #fafafa;
+  }
+  .proto-shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+    object-position: top;
+    background: #f0f0f0;
+  }
   @media print {
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     body { background: #fff; }
-    .doc { box-shadow: none; margin: 0; padding: 16px; max-width: none; }
-    .wf { break-inside: avoid; }
+    .doc { box-shadow: none; margin: 0; padding: 12px 16px; max-width: none; }
+    .wf, .proto-shot { break-inside: avoid; }
+    .proto-shot img { max-height: 360px; }
   }
 </style>
 </head>
@@ -173,6 +202,12 @@
     </div>
     <div class="box" style="border:none;border-top:2px solid #222;border-radius:0">Footer · liên hệ · bản đồ · liên kết</div>
   </div>
+  <div class="proto-shots">
+    <figure class="proto-shot">
+      <img src="../huong-dan/images/01-trang-chu.png" alt="Prototype trang chủ">
+      <figcaption>Prototype thật — 01-trang-chu.png</figcaption>
+    </figure>
+  </div>
 
   <h2 id="wf-course">WF-02 — Khóa học</h2>
   <p class="proto-ref">Prototype: <code>04-khoa-hoc.png</code>, <code>05-khoa-hoc-chi-tiet.png</code></p>
@@ -203,6 +238,16 @@
       </div>
     </div>
   </div>
+  <div class="proto-shots" style="margin-top:16px">
+    <figure class="proto-shot">
+      <img src="../huong-dan/images/04-khoa-hoc.png" alt="Prototype danh sách khóa học">
+      <figcaption>Prototype thật — 04-khoa-hoc.png</figcaption>
+    </figure>
+    <figure class="proto-shot">
+      <img src="../huong-dan/images/05-khoa-hoc-chi-tiet.png" alt="Prototype chi tiết khóa học">
+      <figcaption>Prototype thật — 05-khoa-hoc-chi-tiet.png</figcaption>
+    </figure>
+  </div>
 
   <h2 id="wf-auth">WF-03 — Đăng nhập / Đăng ký</h2>
   <p class="proto-ref">Prototype: <code>02-dang-nhap.png</code>, <code>03-dang-ky-tai-khoan.png</code></p>
@@ -215,6 +260,16 @@
       <div style="margin:12px 0"><span class="btn primary">Đăng nhập</span></div>
       <div style="font-size:.75rem">Quên mật khẩu · Đăng ký tài khoản HV</div>
     </div>
+  </div>
+  <div class="proto-shots">
+    <figure class="proto-shot">
+      <img src="../huong-dan/images/02-dang-nhap.png" alt="Prototype đăng nhập">
+      <figcaption>Prototype thật — 02-dang-nhap.png</figcaption>
+    </figure>
+    <figure class="proto-shot">
+      <img src="../huong-dan/images/03-dang-ky-tai-khoan.png" alt="Prototype đăng ký">
+      <figcaption>Prototype thật — 03-dang-ky-tai-khoan.png</figcaption>
+    </figure>
   </div>
 
   <h2 id="wf-admin">WF-04 — Quản trị (layout chuẩn)</h2>
@@ -254,6 +309,20 @@
       </div>
     </div>
   </div>
+  <div class="proto-shots">
+    <figure class="proto-shot">
+      <img src="../huong-dan/images/10-admin-dashboard.png" alt="Prototype admin dashboard">
+      <figcaption>Prototype thật — 10-admin-dashboard.png</figcaption>
+    </figure>
+    <figure class="proto-shot">
+      <img src="../huong-dan/images/11-admin-courses.png" alt="Prototype admin courses">
+      <figcaption>Prototype thật — 11-admin-courses.png</figcaption>
+    </figure>
+    <figure class="proto-shot">
+      <img src="../huong-dan/images/12-admin-course-create.png" alt="Prototype admin course create">
+      <figcaption>Prototype thật — 12-admin-course-create.png</figcaption>
+    </figure>
+  </div>
 
   <h2 id="wf-learn">WF-05 — Học viên · Lesson player</h2>
   <p class="proto-ref">Prototype: <code>40-hv-dashboard.png</code>, <code>43-hv-hoc-bai.png</code></p>
@@ -277,6 +346,16 @@
         </div>
       </div>
     </div>
+  </div>
+  <div class="proto-shots">
+    <figure class="proto-shot">
+      <img src="../huong-dan/images/40-hv-dashboard.png" alt="Prototype học viên dashboard">
+      <figcaption>Prototype thật — 40-hv-dashboard.png</figcaption>
+    </figure>
+    <figure class="proto-shot">
+      <img src="../huong-dan/images/43-hv-hoc-bai.png" alt="Prototype học bài">
+      <figcaption>Prototype thật — 43-hv-hoc-bai.png</figcaption>
+    </figure>
   </div>
 
   <h2 id="wf-teacher">WF-06 — Cổng giáo viên</h2>
@@ -302,6 +381,16 @@
         <div style="margin-top:10px"><span class="btn primary">Lưu điểm danh</span></div>
       </div>
     </div>
+  </div>
+  <div class="proto-shots">
+    <figure class="proto-shot">
+      <img src="../huong-dan/images/30-gv-dashboard.png" alt="Prototype giáo viên dashboard">
+      <figcaption>Prototype thật — 30-gv-dashboard.png</figcaption>
+    </figure>
+    <figure class="proto-shot">
+      <img src="../huong-dan/images/32-gv-diem-danh.png" alt="Prototype điểm danh">
+      <figcaption>Prototype thật — 32-gv-diem-danh.png</figcaption>
+    </figure>
   </div>
 
   <h2 id="proto">Đối chiếu Prototype (màn hình thật)</h2>
